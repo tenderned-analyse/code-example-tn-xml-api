@@ -5,7 +5,6 @@ Alle aankondigingen op TenderNed zijn openbaar, zodat de gegevens voor iedereen 
 
 1. Zorg ervoor dat een recente versie van Python (3.11 of nieuwer) is geïnstalleerd. 
 1. Met het volgende commando worden de vereisten geïnstalleerd. `pip install -r requirements.txt`.
-1. Kopieer `.env.dist` naar `.env` en vul de gegevens in. Heeft u nog geen inloggegevens? Deze kunt u aanvragen via [functioneelbeheer@tenderned.nl](mailto:functioneelbeheer@tenderned.nl).
 1. Start het script via `python tenderned_xml_api_example.py`.
 
 
