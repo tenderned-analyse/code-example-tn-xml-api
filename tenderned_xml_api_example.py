@@ -18,7 +18,7 @@ def call_tns_xml_api(pub_id: int) -> str:
     # Make the API call using the requests library
     url = f"{BASE_URL}/publicaties/{pub_id}/public-xml"
     logging.info(f"Retrieving data from {url}")
-    response = requests.get(url)
+    response = requests.get(url, timeout=5)
 
     response.raise_for_status()  # Raise an exception if the status code indicates an error
 
